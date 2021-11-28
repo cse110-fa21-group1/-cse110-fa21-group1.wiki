@@ -1,5 +1,5 @@
 ## Status
-### Changes made since second checkpoint
+### Changes made since first checkpoint
 - Added Netlify Deployment
 - Codefactor.io integration for code quality reviews
 
