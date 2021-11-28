@@ -15,6 +15,6 @@
     - Frontend Feature Request
     - Frontend Bug
     - Backend Feature Request
-    - Backend Bug
+    - Backend Bug \
     We also use Github Pull Request Templates in order to create uniform pull requests which ae informative about the developer and the issue they are 
     currently working on. 
