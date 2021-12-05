@@ -11,8 +11,8 @@ We are Team 1 who are heavily inspired by pop culture references and cool movies
 3rd year Comp Science student, from India, loves cricket (on the UCSD cricket team!). Team Lead.
 #### Dominik Lovric
 4th year Comp engineering student, from Sacramento, loves chess and soccer, video games and watching youtube vids! Team Lead.
-#### Pak "Darwin" Hin Chan
-From hong kong, computer science student, interested in basketball, shooting photos and media stuff! Backend Dev.
+#### Pak Hin "Darwin" Chan
+From Hong Kong, computer science student, interested in basketball, shooting photos and media stuff! Backend Dev.
 #### John Yan 
 3rd year Comp science student, plays video games, likes to run, from ERC. Backend Dev.
 #### Jennifer Pham
