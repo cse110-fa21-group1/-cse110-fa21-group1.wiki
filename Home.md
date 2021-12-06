@@ -12,11 +12,11 @@ We are Team 1 who are heavily inspired by pop culture references and cool movies
 #### Dominik Lovric
 4th year Comp engineering student, from Sacramento, loves chess and soccer, video games and watching youtube vids! Team Lead.
 #### Pak Hin "Darwin" Chan
-From Hong Kong, computer science student, interested in basketball, shooting photos and media stuff! Backend Dev.
+From Hong Kong, computer science student, interested in basketball, shooting photos and media stuff! Backend Head Developer.
 #### John Yan 
 3rd year Comp science student, plays video games, likes to run, from ERC. Frontend Dev.
 #### Jennifer Pham
-3rd year comp science student from Warren, plays video games and likes to draw! Frontend Developer.
+3rd year comp science student from Warren, plays video games and likes to draw! Frontend Developer, Head Designer.
 #### Crisostomo Chan 
 Math CS student from Sixth, Internship for SDSC, D&D Master. Frontend Dev.
 #### Tianze Guan
@@ -24,6 +24,6 @@ First year math CS student. Backend Dev.
 #### Zimo Peng
 Third year CE major from Revelle. Backend Dev.
 #### Matthew Chanthirat
-Frontend Developer, boss Designer!
+Frontend Developer, designer!
 #### Chengyang (Mike) Dong
-Frontend Developer.
+Backend Developer.
