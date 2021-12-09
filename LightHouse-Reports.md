@@ -8,4 +8,4 @@
 ![](https://github.com/cse110-fa21-group1/-cse110-fa21-group1/blob/main/source/__tests__/0003.jpg)
 
 ## SEO
-https://github.com/cse110-fa21-group1/-cse110-fa21-group1/blob/main/source/__tests__/0004.jpg
+![](https://github.com/cse110-fa21-group1/-cse110-fa21-group1/blob/main/source/__tests__/0004.jpg)
